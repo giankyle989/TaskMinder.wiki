@@ -90,14 +90,14 @@ TaskMinder follows a **multi-tier architecture**:
 
 ### Authentication
 **Endpoint:** `/api/login`  
-**Method:** `POST`  
+**Method:** `POST`   
 **Body:**
 ```json
 {
   "email": "user@example.com",
   "password": "securepassword"
 }
-
+```
 ### Response
 
 ```json
@@ -109,11 +109,11 @@ TaskMinder follows a **multi-tier architecture**:
     "email": "user@example.com"
   }
 }
-
+```
 ### Create Task
 **Endpoint:** `/api/tasks`  
 **Method:** `POST`  
-**Header:** `Authorization: Bearer {token}`
+**Header:** `Authorization: Bearer {token}`    
 **Body:**
 ```json
 {
@@ -123,7 +123,7 @@ TaskMinder follows a **multi-tier architecture**:
   "due_date": "2025-02-10",
   "assigned_to": 2
 }
-
+```
 ### Response
 
 ```json
