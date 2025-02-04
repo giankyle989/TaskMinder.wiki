@@ -97,3 +97,41 @@ TaskMinder follows a **multi-tier architecture**:
   "email": "user@example.com",
   "password": "securepassword"
 }
+
+### Response
+
+```json
+{
+  "token": "your-auth-token",
+  "user": {
+    "id": 1,
+    "name": "John Doe",
+    "email": "user@example.com"
+  }
+}
+
+### Create Task
+**Endpoint:** `/api/tasks`  
+**Method:** `POST`  
+**Header:** `Authorization: Bearer {token}`
+**Body:**
+```json
+{
+  "title": "Finish React UI",
+  "description": "Complete the TaskMinder frontend design",
+  "priority": "high",
+  "due_date": "2025-02-10",
+  "assigned_to": 2
+}
+
+### Response
+
+```json
+{
+  "id": 101,
+  "title": "Finish React UI",
+  "status": "To Do",
+  "priority": "high",
+  "due_date": "2025-02-10",
+  "assigned_to": 2
+}
